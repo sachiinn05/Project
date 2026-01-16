@@ -1,0 +1,57 @@
+.div1 {
+ height: 100vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ background-color: aliceblue;
+}
+.div2 {
+    background-color: aquamarine;
+    width: 320px;
+    height: 250px;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px;
+}
+.login {
+    text-align: center;
+    text-decoration-color: rgb(255, 0, 170);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.email ,
+.password {
+    text-align: center;
+    background-color: aliceblue;
+    padding: 4px;
+    margin-bottom: 12px;
+    border-radius: 3px;
+    margin-left: 50px;
+    
+
+}
+.loginbtn{
+    display: flex;
+    
+    margin-left: 125px;
+    background-color: red;
+    width: 50px;
+    justify-content: center;
+}
+.loginbtn:hover{
+    cursor: pointer;
+}
+.para {
+    font-weight: 600;
+}
+.link {
+  color: #007bff;
+  text-decoration: none;
+  margin-left: 4px;
+}
+.error{
+    text-align: center;
+    text-shadow: 1ch;
+    color: red;
+    margin-top: 10px;
+}
