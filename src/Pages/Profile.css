@@ -1,0 +1,75 @@
+/* Page background */
+body {
+  background-color: #0f172a; /* dark slate */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main container */
+.d11 {
+  width: 350px;
+  margin: 60px auto;
+  background-color: #020617;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* Profile heading */
+.profile {
+  color: #38bdf8;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Image container */
+.d12 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Profile image */
+.d12 img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #38bdf8;
+}
+
+/* Inputs wrapper */
+.d13 {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Inputs */
+.p1,
+.p2,
+.p3 {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  background-color: #020617;
+  color: #e5e7eb;
+  font-size: 15px;
+  outline: none;
+}
+
+/* Input focus effect */
+.p1:focus,
+.p2:focus,
+.p3:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 5px rgba(56, 189, 248, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .d11 {
+    width: 90%;
+    margin: 40px auto;
+  }
+}

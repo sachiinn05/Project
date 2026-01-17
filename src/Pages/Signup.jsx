@@ -1,18 +1,19 @@
 import React, { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import "./Signup.css"
 const Signup = () => {
   const[firstname,setFirstName]=useState("");
   const [lastname,setLastName]=useState("");
   const [email,setEmail]=useState("");
   const [password,setPassword]=useState("");
+  const navigate=useNavigate();
   const handleSignup=()=>{
     if(firstname=="" || lastname=="" || email=="" || password=="")
     {
       alert("fill the from");
       return;
     }
-    console.log(firstname,lastname,email,password);
+    navigate('/profile')
     
   }
   return (
