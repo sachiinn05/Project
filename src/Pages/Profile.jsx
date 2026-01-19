@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import './Profile.css'
+import { Link } from 'react-router-dom'
 
 const Profile = () => {
    const [firstName,setFirstName]=useState("Sachin")
@@ -31,6 +32,7 @@ const Profile = () => {
                 value={email}
                 onChange={(e)=>setEmail(e.target.value)}
                 />
+                <Link to="/logout">Logout</Link>
             </div>
         </div>
     </div>
