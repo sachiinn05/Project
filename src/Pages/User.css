@@ -1,0 +1,50 @@
+body {
+  background-color: #7c8eb9;
+  color: #0d0d0d;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page title */
+.users-title {
+  color: #ec1e3d;
+  margin: 20px;
+  font-size: 28px;
+}
+
+/* 🔥 GRID CONTAINER */
+.users-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* User card */
+.user-card {
+  background-color: #d6d05a;
+  border: 1px solid #070304;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Section headings */
+.user-card h4 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  color: #d51b4d;
+}
+
+/* 📱 Responsive (Tablet) */
+@media (max-width: 992px) {
+  .users-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 📱 Responsive (Mobile) */
+@media (max-width: 600px) {
+  .users-container {
+    grid-template-columns: 1fr;
+  }
+}
