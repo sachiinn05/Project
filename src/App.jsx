@@ -7,6 +7,7 @@ import ForgetPassword from "./Pages/ForgetPassword"
 import Profile from "./Pages/Profile"
 import Logout from "./Pages/Logout"
 import User from "./Pages/User"
+import Products from "./Pages/Products"
 
 const App = () => {
   return (
@@ -18,6 +19,7 @@ const App = () => {
       <Route path="/profile" element={<Profile/>}/>
       <Route path="/logout" element={<Logout/>}/>
       <Route path="/user" element={<User/>}/>
+      <Route path="/products" element={<Products/>}/>
       
     </Routes>
     </BrowserRouter>
